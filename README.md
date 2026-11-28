@@ -55,6 +55,12 @@ Uma experiência web inspirada em Minecraft. Clique nos ícones da hotbar ou use
 3. Para montar uma receita à mão, selecione um ingrediente no catálogo e clique no espaço desejado. No computador, use o botão direito sobre um espaço para esvaziá-lo.
 4. Quando os nove espaços coincidirem com a receita, o ícone aparece no quadrado à direita. Clique nele para abrir o destino quando houver um link configurado.
 
+### Como a bancada reconhece uma receita
+
+A bancada guarda os nove espaços em um array, usando `null` nas posições vazias. A cada mudança, o componente compara o nome do ingrediente em cada posição com as combinações cadastradas. O resultado só aparece quando as nove posições batem, incluindo as vazias. A mesma grade funciona ao montar a receita à mão ou ao escolhê-la no catálogo.
+
+[Ver a lógica da bancada](./src/React-components/CraftTable/Resultado.jsx)
+
 ### Guia de receitas
 
 As **16 combinações** abaixo reproduzem o arquivo [`combinacoes.js`](./src/data/combinacoes.js). A bancada tem **3 × 3 espaços**. Leia cada linha da esquerda para a direita e deixe os espaços vazios como aparecem na imagem. Clique em um cartão para ampliá-lo.
