@@ -1,8 +1,7 @@
-import Inicio from "../../assets/img/GramaPequeno.png";
-import Sobre from "../../assets/img/sobre.png";
-import Projeto from "../../assets/img/bancada-1.webp";
-import Contato from "../../assets/img/contato.png"
-import "../../assets/css/header.css";
+import Inicio from "../../../assets/img/GramaPequeno.png";
+import Sobre from "../../../assets/img/sobre.png";
+import Projeto from "../../../assets/img/bancada-1.webp";
+import "../../../assets/css/header.css";
 import { useEffect, useState } from "react";
 
 export default function Header({ BlocosGrama }){

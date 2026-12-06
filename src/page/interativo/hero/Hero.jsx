@@ -1,6 +1,6 @@
-import CardPerfil from "../../assets/components/CardPerfil";
-import InfoHero from "../../assets/components/InfoHero";
-import "../../assets/css/hero.css";
+import CardPerfil from "../../../assets/components/CardPerfil";
+import InfoHero from "../../../assets/components/InfoHero";
+import "../../../assets/css/hero.css";
 
 
 export default function Hero({ setBlocosGrama, block1, setBlock1, block2, setBlock2, setBlock3, block3 }){

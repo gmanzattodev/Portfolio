@@ -1,8 +1,8 @@
 import { useState } from "react";
-import "../assets/css/Projetos.css";
-import Livro from "../assets/img/livroCraft.webp";
-import InfoProjetos from "../assets/components/InfoProjetos";
-import Resultados from "../React-components/CraftTable/Resultado";
+import "../../assets/css/Projetos.css";
+import Livro from "../../assets/img/livroCraft.webp";
+import InfoProjetos from "../../assets/components/InfoProjetos";
+import Resultados from "../../React-components/CraftTable/Resultado";
 
 export default function Projetos({ setImg }) {
   const [clickLivro, setClickLivro] = useState(false);

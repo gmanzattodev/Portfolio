@@ -1,10 +1,10 @@
 import "./App.css";
-import Hero from "./page/hero/Hero";
-import Header from "./page/Header/Header";
+import Hero from "./page/interativo/hero/Hero";
+import Header from "./page/interativo/Header/Header";
 import { useEffect, useState } from "react";
-import Sobre from "./page/Sobre";
+import Sobre from "./page/interativo/Sobre";
 import Mao from "./assets/img/mao.webp";
-import Projetos from "./page/Projetos";
+import Projetos from "./page/interativo/Projetos";
 import livro from "./assets/img/contato.png";
 import Livro from "./React-components/livros/livro";
 import EntradaPort from "./React-components/EntradaPortfólio/EntradaPort";
@@ -16,6 +16,7 @@ import TecnologiasProf from "./page/Profissional/TecnologiasProf";
 import ProjetosProf from "./page/Profissional/ProjetosProf";
 import ContatoProf from "./page/Profissional/ContatoProf";
 import LivroEncantado from "./assets/img/livroEncantado.png";
+import MinecraftInicio from "./page/Minecraft/React-components/MinecraftInicio";
 
 function App() {
   const [BlocosGrama, setBlocosGrama] = useState(null);
@@ -63,7 +64,8 @@ function App() {
           {abrirLivro && <Livro setImg={setImg} />}
         </main>
       )}
-      {clickEntrada && <EntradaPort setClickPort={setClickPort} setClickProf={setClickProf} setClickEntrada={setClickEntrada} />}
+      <MinecraftInicio />
+      {/*clickEntrada && <EntradaPort setClickPort={setClickPort} setClickProf={setClickProf} setClickEntrada={setClickEntrada} />*/}
       {clickProf && (
         <main className="Profissional">
           <div className="headerMeio">

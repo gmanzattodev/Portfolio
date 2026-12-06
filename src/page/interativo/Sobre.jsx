@@ -1,6 +1,6 @@
 import { useState } from "react";
-import "../assets/css/Sobre.css";
-import Modal from "../assets/components/Modal";
+import "../../assets/css/Sobre.css";
+import Modal from "../../assets/components/Modal";
 
 export default function Sobre() {
   const [text, setText] = useState("");
