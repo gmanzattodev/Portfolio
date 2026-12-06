@@ -6,6 +6,7 @@
     justify-content: center;
     align-items: center;
     position: relative;
+    overflow: hidden;
 }
 .videoFundo{
     position: absolute;
@@ -31,6 +32,7 @@
     flex-direction: column;
     min-height: 100vh;
     justify-content: space-between;
+    align-items: center;
 }
 .titulo{
     width: 100%;
@@ -74,4 +76,47 @@
     to{
         transform: rotate(-20px) scale(1.1);
     }
+}
+.btns-mine{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: min(100%, 60%);
+    align-items: center;
+    justify-content: center;
+}
+.btns-mine button{
+    width: 100%;
+    padding: 15px;
+    border-radius: 0;
+    background-color: rgb(153, 153, 153);
+    box-shadow: inset -1px -1px 1px 1px rgb(64, 64, 64), inset 1px 1px 1px 1px rgb(207, 206, 206);
+    border: 2px solid #000;
+    color: #fff;
+    font-family: "Monocraft";
+    text-shadow: 1px 1px 3px black;
+    cursor: pointer;
+    font-size: 16px;
+}
+.btn-2{
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+.bottombar{
+    display: flex;
+}
+.bottombar p{
+    position: absolute;
+    color: #fff;
+    text-shadow: 1px 1px 2px black;
+    font-family: "Monocraft";
+}
+.bottombar .p1{
+    bottom: 1px;
+    left: 1px;
+}
+.bottombar .p2{
+    right: 5px;
+    bottom: 5px;
 }

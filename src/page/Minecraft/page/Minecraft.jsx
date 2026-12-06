@@ -26,8 +26,8 @@ export default function Minecraft() {
           </div>
 
           <div className="bottombar">
-            <p>Manzatto 2.0</p>
-            <p>Copyright Manzatto</p>
+            <p className="p1">Manzatto 2.0</p>
+            <p className="p2">Copyright Manzatto</p>
           </div>
         </article>
       </section>
