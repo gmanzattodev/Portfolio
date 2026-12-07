@@ -1,11 +1,13 @@
 import "../css/minecraft.css";
 import video from "../../../assets/video/fundo.mp4";
+import Fundo from "../../../assets/img/minecraft/fundoV.png";
+import { Link } from "react-router-dom";
 
 export default function Minecraft() {
   return (
     <>
       <section className="minecraft">
-        <video className="videoFundo" muted autoPlay loop playsInline>
+        <video className="videoFundo" muted autoPlay loop playsInline poster={Fundo}>
             <source src={video} type="video/mp4"/>
         </video>
         <article className="info-mine">
@@ -16,7 +18,7 @@ export default function Minecraft() {
           </div>
 
           <div className="btns-mine">
-            <button>Entrar no mundo</button>
+            <button><Link to="/SinglePlayer">Entrar no mundo</Link></button>
             <button>Meus projetos</button>
             <button>Quem sou eu</button>
             <div className="btn-2">

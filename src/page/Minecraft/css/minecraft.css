@@ -31,6 +31,7 @@
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    width: 100%;
     justify-content: space-between;
     align-items: center;
 }
@@ -40,7 +41,7 @@
     position: relative;
 }
 .titulo h1{
-    font-size: clamp(2rem, 5vw, 6rem);
+    font-size: clamp(4rem, 7vw, 8rem);
     font-family: "Miner";
     transform: perspective(1000px) rotateX(30deg);
     color: rgb(147, 147, 147);
@@ -50,8 +51,9 @@
     position: absolute;
     top: 82%;
     left: 50%;
+    white-space: nowrap;
     transform: translate(-50%, -50%) perspective(1000px) rotateX(40deg);
-    font-size: 24px;
+    font-size: clamp(1rem, 3.5vw, 2em);
     font-family: "Miner-reg";
     color: #c9c8c8;
     text-shadow: 1px 5px 1px rgb(39, 39, 39), 1px 1px 5px rgb(0, 0, 0);
@@ -60,10 +62,11 @@
     display: inline-block;
     position: absolute;
     top: 70%;
-    right: -20%;
-    color: #eeff00;
+    right: 25%;
+    color: #ffee00;
     transform: rotate(-20deg);
     font-family: "Monocraft";
+    font-size: 17px;
     text-shadow: 1px 1px 2px black;
     font-weight: 600;
     animation: pull 1s ease-in-out infinite alternate;
@@ -81,7 +84,8 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
-    width: min(100%, 60%);
+    width: 60%;
+    max-width: 300px;
     align-items: center;
     justify-content: center;
 }
@@ -89,6 +93,7 @@
     width: 100%;
     padding: 15px;
     border-radius: 0;
+    white-space: nowrap;
     background-color: rgb(153, 153, 153);
     box-shadow: inset -1px -1px 1px 1px rgb(64, 64, 64), inset 1px 1px 1px 1px rgb(207, 206, 206);
     border: 2px solid #000;
@@ -97,6 +102,16 @@
     text-shadow: 1px 1px 3px black;
     cursor: pointer;
     font-size: 16px;
+}.btns-mine button:hover{
+    background-color: rgb(101, 222, 255);
+    color: #ffee00;
+}
+.btns-mine button a{
+    text-decoration: none;
+    color: #fff;
+}
+.btns-mine button:hover a{
+    color: #ffee00;
 }
 .btn-2{
     display: flex;
