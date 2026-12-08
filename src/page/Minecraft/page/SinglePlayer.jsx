@@ -1,17 +1,22 @@
-import { useState } from "react"
+import { useRef, useState } from "react"
 import { Link } from "react-router-dom"
 import MundoSingle from "../React-components/MundoSingle"
 import "../css/singleplayer.css";
 import { projetos } from "../../../data/projetos";
+import { demonstracoes } from "../../../data/demonstracoes"
+import ModalMundo from "../React-components/ModalMundo";
 
 export default function SinglePlayer() {
     const [input, setInput] = useState("")
     const [selectMundo, setSelectMundo] = useState(false)
     const [tecnologia, setTecnologia] = useState(false)
+    const modalRef = useRef(null)
 
     const busca = input.trim().toLowerCase()
     const projetosFiltrados = projetos.filter((projeto) => projeto.titulo.toLowerCase().includes(busca))
+    const demo = demonstracoes.find(d => d.id === selectMundo)
     const projetosLink = projetos.find(p => p.id === selectMundo)?.link
+
     return (
         <>
             <section className="singleplayer">
@@ -21,7 +26,7 @@ export default function SinglePlayer() {
                     </div>
 
                     <MundoSingle tecnologia={tecnologia} setSelectMundo={setSelectMundo} selectMundo={selectMundo} projetosFiltrados={projetosFiltrados}/>
-
+                    <ModalMundo demo={demo} modalRef={modalRef} />
                     <div className="btns-single">
                         <div className="btn-single">
                             <a href={projetosLink} target="_blank">
@@ -35,9 +40,11 @@ export default function SinglePlayer() {
                             </div>
                         </div>
                         <div className="btn-single">
-                            <button className={selectMundo ? "" : "none"}>Ver demonstração</button>
+                            <button className={`${selectMundo ? "" : "none"}`} onClick={() => modalRef.current.showModal()}>Ver demonstração</button>
                             <div className="buttons-single">
-                                <button>Contato</button>
+                                <a href="https://wa.me/5519995937457" target="_blank" rel="noopener noreferrer">
+                                    <button>Contato</button>
+                                </a>
                                 <button><Link to="/">Voltar</Link></button>
                             </div>
                         </div>

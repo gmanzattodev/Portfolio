@@ -19,7 +19,6 @@ export default function Minecraft() {
 
           <div className="btns-mine">
             <button><Link to="/SinglePlayer">Entrar no mundo</Link></button>
-            <button>Meus projetos</button>
             <button>Quem sou eu</button>
             <div className="btn-2">
               <button>Opções</button>
