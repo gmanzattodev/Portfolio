@@ -1,0 +1,65 @@
+.loading{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.479), black), url("../../../assets/img/minecraft/fundo-caverna.webp") center center no-repeat;
+    background-size: cover;
+}
+.progress-loading{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+}
+.progress-loading p{
+    font-family: "Monocraft";
+    color: #fff;
+    font-size: 14px;
+    letter-spacing: 0.1px;
+}
+.progress-loading progress{
+    appearance: none;
+    width: 20vw;
+    background: #000;
+    border-radius: 0;
+    height: 3px;
+    border: none;
+}
+.progress-loading progress::-webkit-progress-bar {
+    background-color: #333;
+}
+.progress-loading progress::-webkit-progress-value {
+    background-color: #00ff00;
+}
+.progress-loading progress::-moz-progress-bar {
+    background-color: #00ff00;
+}
+.pilha{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 5%;
+}
+.texto p{
+    padding: 10px 20px;
+    background-color: #00ff0020;
+    color: #fff;
+    font-family: "Monocraft", monospace;
+    border: 2px solid green;
+    animation: aparecer 1s linear forwards;
+}
+
+@keyframes aparecer {
+    from{
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
