@@ -1,52 +1,23 @@
-<div align="center">
+# Manzatto · Portfólio interativo
 
-# Giovani Manzatto · Portfólio
+Transformei meus projetos em mundos de Minecraft. No menu **Manzatto · Portfolio Edition**, clique em **Entrar no mundo** para abrir o catálogo. Para experimentar a bancada de criação, selecione **Manzatto | Portfólio** e clique em **Explorar projetos**.
 
-**Desenvolvimento front-end, interfaces interativas e projetos autorais.**
+[**Abrir o portfólio**](https://gmanzattodev.github.io/Portfolio/)
 
-[**Ver demo**](https://gmanzattodev.github.io/Portfolio/) · [**Ver repositório**](https://github.com/gmanzattodev/Portfolio) · [Perfil no GitHub](https://github.com/gmanzattodev)
+## O que desenvolvi
 
-[![React](https://img.shields.io/badge/React-15232E?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-15232E?style=flat-square&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
-[![Vite](https://img.shields.io/badge/Vite-15232E?style=flat-square&logo=vite&logoColor=9E8AFF)](https://vite.dev/)
-[![GSAP](https://img.shields.io/badge/GSAP-15232E?style=flat-square&logo=greensock&logoColor=88CE02)](https://gsap.com/)
-
-[Entrada](#entrada) · [Portfólio profissional](#portfólio-profissional) · [Portfólio interativo Minecraft](#portfólio-interativo-minecraft) · [Receitas](#guia-de-receitas) · [Rodar localmente](#rodar-localmente)
-
-</div>
+- **Menu e seleção de mundos.** Criei um menu com vídeo de fundo em loop e uma lista de projetos com capa e descrição. A busca filtra os títulos enquanto você digita. O botão **Tecnologias** mostra as ferramentas usadas em cada mundo.
+- **Demonstrações dos projetos.** Selecione um mundo e clique em **Ver demonstração** para abrir sua ficha com imagem, descrição e link. O botão **Código** leva ao repositório. Entre os mundos estão o site do nosso estúdio de fotografia, o desktop GM OS 2.0 e o EsportCars.
+- **Transição de carregamento.** Usei React Router para navegar entre o menu, a seleção e a tela de carregamento. A barra de progresso e as mensagens simulam a preparação do mundo.
+- **Estante interativa.** Na seção **Sobre**, o visitante pode escrever o título e a descrição de uma história. Ela aparece como um livro colorido na estante durante a visita.
+- **Bancada de criação.** Implementei uma grade de nove espaços que reconhece receitas pela posição dos ingredientes. Os resultados revelam meus projetos e até um livro de contato que o visitante pode equipar.
 
 <p align="center"><a href="https://gmanzattodev.github.io/Portfolio/"><img src="./docs/capturas/bancada-esportcars.jpg" width="960" alt="Captura do portfólio interativo com o catálogo de aplicações, a receita de EsportCars preenchida na bancada 3 × 3 e o ícone do carro no espaço de resultado." /></a><br /><sub>A receita de EsportCars preenchida na bancada, com o projeto revelado à direita.</sub></p>
 
----
 
-## Entrada
+## Dentro do mundo do portfólio
 
-A tela inicial apresenta quem sou, as tecnologias que uso e dois caminhos para conhecer meu trabalho. Escolha a versão profissional para consultar projetos e habilidades ou entre no modo interativo para descobrir projetos na bancada.
-
-<table>
-  <tr>
-    <th width="50%">Portfólio profissional</th>
-    <th width="50%">Portfólio interativo</th>
-  </tr>
-  <tr>
-    <td align="center"><a href="#portfólio-profissional"><img src="./src/assets/img/imgEntrada/cardProfissional.png" alt="Arte do cartão da experiência profissional" width="360" /></a></td>
-    <td align="center"><a href="#portfólio-interativo-minecraft"><img src="./src/assets/img/imgEntrada/cardMine.png" alt="Arte do cartão da experiência interativa inspirada em Minecraft" width="360" /></a></td>
-  </tr>
-</table>
-
-## Portfólio profissional
-
-Uma apresentação direta do meu trabalho como desenvolvedor front-end em formação. A navegação leva às seções **Início**, **Sobre**, **Tecnologias**, **Projetos** e **Contato**. A seção de tecnologias reúne HTML, CSS, JavaScript, React, GSAP e Git com barras que representam meu progresso nos estudos.
-
-| Projeto em destaque | O que você encontra |
-| --- | --- |
-| [Site do estúdio](https://gmanzattodev.github.io/Mariliamanzattofurlan/) | Portfólio de fotografia com agendamento pelo WhatsApp. |
-| [GM OS 2.0](https://github.com/gmanzattodev/GMOS-2.0) | Uma área de trabalho no navegador com dock e janelas. |
-| **Kombi OS** | Interface multimídia de um projeto automotivo. |
-
-## Portfólio interativo Minecraft
-
-Uma experiência web inspirada em Minecraft. Clique nos ícones da hotbar ou use as teclas `1` para **Início**, `2` para **Sobre** e `3` para **Projetos**. Procure os três blocos de grama na abertura, adicione uma história à estante e combine itens para revelar projetos.
+Clique nos ícones da hotbar ou use as teclas `1` para **Início**, `2` para **Sobre** e `3` para **Projetos**. Procure os três blocos de grama na abertura, adicione uma história à estante e combine itens para revelar projetos.
 
 ### Como usar a bancada
 
@@ -149,14 +120,13 @@ npm run dev
 
 A publicação no GitHub Pages é feita pelo [workflow do repositório](./.github/workflows/deploy.yml).
 
-## Código
+## Onde encontrar o código
 
-| Caminho | Responsabilidade |
+| Arquivo ou pasta | O que implementei |
 | --- | --- |
-| [`src/App.jsx`](./src/App.jsx) | Exibe a entrada ou a experiência escolhida pelo visitante. |
-| [`src/React-components/EntradaPortfólio/`](./src/React-components/EntradaPortf%C3%B3lio/) | Tela inicial e seleção da experiência. |
-| [`src/page/Profissional/`](./src/page/Profissional/) | Seções e navegação da versão profissional. |
-| [`src/React-components/CraftTable/`](./src/React-components/CraftTable/) | Catálogo, interação com os espaços e exibição do resultado. |
-| [`src/data/combinacoes.js`](./src/data/combinacoes.js) e [`src/data/receitas.js`](./src/data/receitas.js) | Padrões da bancada, ingredientes e ícones. |
+| [Telas do menu](./src/page/Minecraft/page/) | Menu com vídeo, seleção de mundos e carregamento. |
+| [Catálogo](./src/data/projetos.js) e [demonstrações](./src/data/demonstracoes.js) | Conteúdo exibido ao pesquisar ou selecionar um projeto. |
+| [App.jsx](./src/App.jsx) | Transição para o portfólio e estado compartilhado dos blocos, do item equipado e do livro. |
+| [Bancada](./src/React-components/CraftTable/) | Seleção de ingredientes, montagem das receitas e resultado. |
 
 Desenvolvido por **[Giovani Manzatto](https://github.com/gmanzattodev)** · [Licença MIT](./LICENSE)
