@@ -5,11 +5,10 @@ import "../css/singleplayer.css";
 import { projetos } from "../../../data/projetos";
 import { demonstracoes } from "../../../data/demonstracoes";
 import ModalMundo from "../React-components/ModalMundo";
-import Loading from "./Loading";
 
-export default function SinglePlayer() {
+
+export default function SinglePlayer({ setSelectMundo, selectMundo }) {
   const [input, setInput] = useState("");
-  const [selectMundo, setSelectMundo] = useState(false);
   const [tecnologia, setTecnologia] = useState(false);
   const modalRef = useRef(null);
 

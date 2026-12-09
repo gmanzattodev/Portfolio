@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import "../css/Loading.css";
 import { useLocation } from "react-router-dom";
 
-export default function Loading() {
+export default function Loading({ setAparecer, setSumir }) {
   const [block, setBlock] = useState([]);
   const [progress, setPogress] = useState(0);
 
@@ -39,6 +39,7 @@ export default function Loading() {
 
       if (proximoBloco === totalTextos) {
         setPogress(100);
+        
       } else {
         const aumentar = Math.floor(Math.random() * 20) + 1;
         const limite = 100 - (totalTextos - proximoBloco);
@@ -55,8 +56,12 @@ export default function Loading() {
   useEffect(() => {
     if (!destino || block.length !== totalTextos) return;
 
+    setAparecer(true)
+    setSumir(false)
+
     const timer = setTimeout(() => {
       window.location.assign(destino);
+      
     }, 1000);
 
     return () => clearTimeout(timer);
